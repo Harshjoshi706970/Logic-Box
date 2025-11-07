@@ -1,3 +1,8 @@
+# Joshi Harsh 
+# GR ID: 12024
+
+
+
 print('Welcome to the pattern genrator and number analyser!')
 
 print ('select options')
@@ -36,4 +41,5 @@ while True:
             case 3:
                 print('exit the program good By')
                 break
+
     
